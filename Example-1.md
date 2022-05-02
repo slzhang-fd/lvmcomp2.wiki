@@ -1,7 +1,7 @@
 
-## Simulation for an M2PL model under the confirmatory setting
-## using the "Unified stochastic proximal algorithm" `USP()`
+## Simulation for an M2PL model under the confirmatory setting using the "Unified stochastic proximal algorithm" `USP()`
 
+```
 ## load the package
 library(lvmcomp2)
 
@@ -52,6 +52,6 @@ data.frame("est_sigma" = result_sa_conf$sigma_hat, "true_sigma"=sigma)
 
 ## standard errors for estimated parameters can be obtained
 se_all <- sqrt(diag(solve(result_sa_conf$oakes)))
-
+```
 
 
