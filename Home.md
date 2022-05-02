@@ -9,7 +9,7 @@
 ## Install the `lvmcomp2` package from GitHub
 ```
 ## install required packages
-required_packages <- c("Rcpp", "RcppArmadillo")
+required_packages <- c("remotes", "Rcpp", "RcppArmadillo")
 new_packages <- required_packages[!(required_packages %in% installed.packages()[,"Package"])]
 if(length(new_packages)) install.packages(new_packages)
 
@@ -18,5 +18,4 @@ remotes::install_github("slzhang-fd/lvmcomp2")
 
 ## Usage 
 Check two examples in 
-- [Two-factor-hierarchical-model](https://github.com/slzhang-fd/hmstem/wiki/1.-Two-factor-hierarchical-model)
-- [Three-factor-hierarchical-model](https://github.com/slzhang-fd/hmstem/wiki/2.-Three-factor-hierarchical-model)
+- [Example 1](https://github.com/slzhang-fd/lvmcomp2/wiki/Example 1)
