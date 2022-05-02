@@ -17,5 +17,5 @@ remotes::install_github("slzhang-fd/lvmcomp2")
 ```
 
 ## Usage 
-Check two examples in 
+Check an example in (More will be added soon)
 - [Example 1](https://github.com/slzhang-fd/lvmcomp2/wiki/Example-1)
