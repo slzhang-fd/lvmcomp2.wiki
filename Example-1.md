@@ -1,5 +1,4 @@
-
-## Simulation for an M2PL model under the confirmatory setting using the "Unified stochastic proximal algorithm" `USP()`
+### This page shows a toy example for estimating the confirmatory IRT model using the proposed USP method.
 
 ```
 ## load the package
