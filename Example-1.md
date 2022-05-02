@@ -1,4 +1,4 @@
-### This page shows a toy example for estimating the confirmatory IRT model using the proposed USP method.
+### A toy example for estimating the confirmatory IRT model using the proposed USP method.
 
 ```
 ## load the package
