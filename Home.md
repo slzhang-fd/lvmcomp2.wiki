@@ -1,10 +1,9 @@
-`lvmcomp2` is an R package for fast estimation of latent variable models with high-dimensional latent variables and constrained/penalized parameters.
+`lvmcomp2` is an R package for fast estimation of latent variable models with high-dimensional latent variables and with constrained/penalized parameters.
 
 ## Why `lvmcomp2`?
-- fast speed. By using state-of-the-art proximal quasi-Newton SA algorithms, `lvmcomp2` is much quicker than commonly implemented numerical integration methods or the Stochastic EM algorithm. 
-- include a general class of algorithms which is able to handle many latent variable models.
-- written concisely in a combination of R and C++.  
-
+- Fast. By using state-of-the-art proximal quasi-Newton SA algorithms, `lvmcomp2` is much quicker than commonly implemented numerical integration methods or the Stochastic EM algorithm. 
+- General. Include a general class of algorithms capable of handling many latent variable models.
+- Written concisely in a combination of R and C++.  
 
 ## Install the `lvmcomp2` package from GitHub
 ```
